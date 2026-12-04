@@ -1,22 +1,22 @@
 {
-  "status": "临近期中",
-  "updated": "2026-11-18",
+  "status": "准备N1",
+  "updated": "2026-12-04",
   "items": [
     {
       "icon": "🎧",
       "label": "正在收听",
-      "content": "谁－廖俊涛"
+      "content": "Back to friends-Sombr"
     },
     {
       "icon": "🎮",
       "label": "最近在玩",
-      "content": "啥也没玩了。感觉只有时间摸摸炉石。"
+      "content": "考前就想玩群星文明这种吊东西正常吗？"
     },
     {
       "icon": "💻",
       "label": "正在进行",
-      "content": "准备乐天面试。下一步准备搓个agy的remote app"
+      "content": "agy remote已经美美用上了。周末考N1"
     }
   ],
-  "note": "天气差的一。还到emo期了，这几天天天早上八九点睡觉。享福。"
+  "note": "天气好起来了，睡眠也直接回归人类作息，真享福了"
 }
