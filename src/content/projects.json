@@ -1,6 +1,21 @@
 {
   "projects": [
     {
+      "name": "🚀 AGY Remote Hub",
+      "tag": "Flutter / Dart · FastAPI · GitHub",
+      "description": {
+        "zh": "Google Antigravity 跨平台多节点远程协同控制中心。采用 Edge Gateway + 无状态 Node Agent（FastAPI / SQLite WAL / HMAC-SHA256）分离架构与 Flutter 三端客户端（Web 桌面工作台 / iOS PWA / Android），支持多用户 RBAC 隔离、实时增量事件流、四维 Diff 审查、受控文件沙箱、xterm 远程终端与原生 Automations 调度。",
+        "ja": "Google Antigravity 向けのクロスプラットフォーム・マルチノード遠隔協調コントロールセンター。Edge Gateway ＋ ステートレス Node Agent（FastAPI / SQLite WAL / HMAC-SHA256）分離構成と Flutter マルチプラットフォームクライアント（Web / iOS PWA / Android）を備え、RBAC 分離、リアルタイム増分ストリーム、Diff レビュー、ファイルサンドボックス、xterm リモート端末、Automations 管理に対応。",
+        "en": "Cross-platform, multi-node remote control hub for Google Antigravity. Combines a decoupled Edge Gateway + stateless Node Agent backend (FastAPI, SQLite WAL, HMAC-SHA256) with a Flutter client (Web desktop workbench, iOS PWA, Android), featuring multi-user RBAC isolation, real-time incremental streaming, 4D diff review, sandboxed file access, xterm PTY, and native Automations."
+      },
+      "links": [
+        {
+          "type": "github",
+          "href": "https://github.com/TetraAcc/agy-mobile"
+        }
+      ]
+    },
+    {
       "name": "🎯 astrbot_plugin_deadbot",
       "tag": "Python · GitHub",
       "description": {
