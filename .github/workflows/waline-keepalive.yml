@@ -1,0 +1,27 @@
+name: Keep Waline & Supabase Alive
+
+on:
+  schedule:
+    # Run every 3 days at 03:17 UTC (12:17 JST) to prevent Supabase free-tier 7-day auto-pause
+    - cron: '17 3 */3 * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Ping Waline comment API
+        run: |
+          URL="https://website-comment-pi.vercel.app/api/comment?path=%2Fabout&pageSize=1&page=1"
+          HTTP_CODE=$(curl -sS -o /tmp/waline_resp.txt -w "%{http_code}" \
+            --retry 2 --retry-delay 5 --max-time 25 "$URL")
+          echo "HTTP status: $HTTP_CODE"
+          head -c 300 /tmp/waline_resp.txt || true
+          echo ""
+          if [ "$HTTP_CODE" -ne 200 ]; then
+            echo "::error::Waline API returned HTTP $HTTP_CODE (Supabase may be paused or unreachable)"
+            exit 1
+          fi

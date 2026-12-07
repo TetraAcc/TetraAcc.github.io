@@ -134,29 +134,43 @@ collections:
             widget: 'list'
             summary: '{{fields.icon}} {{fields.label}}: {{fields.content}}'
             fields:
-              - { label: '图标 (Emoji)', name: 'icon', widget: 'string', default: '📌' }
+              - label: '图标 (Emoji)'
+                name: 'icon'
+                widget: 'select'
+                default: '📌'
+                options:
+                  - { label: '📌 默认 / 动态', value: '📌' }
+                  - { label: '💻 正在进行 / 代码开发', value: '💻' }
+                  - { label: '🛠️ 折腾工具 / 项目', value: '🛠️' }
+                  - { label: '🚀 推进目标 / 发布', value: '🚀' }
+                  - { label: '📝 备考学习 / 写作', value: '📝' }
+                  - { label: '📚 正在阅读 / 书籍', value: '📚' }
+                  - { label: '🎓 学业 / 课程', value: '🎓' }
+                  - { label: '💼 求职 / 工作', value: '💼' }
+                  - { label: '🎧 正在收听 / 音乐', value: '🎧' }
+                  - { label: '🎵 歌单 / 旋律', value: '🎵' }
+                  - { label: '🎸 乐器 / 演奏', value: '🎸' }
+                  - { label: '🎙️ 播客 / 电台', value: '🎙️' }
+                  - { label: '🎮 最近在玩 / 游戏', value: '🎮' }
+                  - { label: '🎬 最近在看 / 电影', value: '🎬' }
+                  - { label: '📺 追番 / 视频', value: '📺' }
+                  - { label: '📷 摄影 / 记录', value: '📷' }
+                  - { label: '☕ 日常小憩 / 咖啡', value: '☕' }
+                  - { label: '🍜 美食 / 探店', value: '🍜' }
+                  - { label: '🏃 运动 / 健身', value: '🏃' }
+                  - { label: '💤 作息 / 睡眠', value: '💤' }
+                  - { label: '✈️ 旅行 / 出行', value: '✈️' }
+                  - { label: '🛒 近期好物 / 购入', value: '🛒' }
+                  - { label: '🌱 习惯养成 / 日常', value: '🌱' }
+                  - { label: '💡 灵感 / 想法', value: '💡' }
+                  - { label: '🔥 沉迷 / 冲刺', value: '🔥' }
+                  - { label: '💭 思考 / 随想', value: '💭' }
+                  - { label: '🌤️ 天气 / 心情', value: '🌤️' }
+                  - { label: '❄️ 冬日 / 下雪', value: '❄️' }
+                  - { label: '🌸 春日 / 赏花', value: '🌸' }
               - { label: '栏目名称 (Label)', name: 'label', widget: 'string', default: '正在进行' }
               - { label: '内容 (Content)', name: 'content', widget: 'string' }
           - { label: '碎碎念 (Note)', name: 'note', widget: 'text', required: false }
-      - name: 'links'
-        label: '🔗 友链与灵感站列表 (Links)'
-        file: 'public/links.json'
-        format: 'json'
-        fields:
-          - label: '友链分组 (Friends Groups)'
-            name: 'friends'
-            widget: 'list'
-            fields:
-              - { label: '分组标识 (ID)', name: 'id_name', widget: 'string' }
-              - { label: '分组说明 (Desc)', name: 'desc', widget: 'string' }
-              - label: '成员链接列表 (Links)'
-                name: 'link_list'
-                widget: 'list'
-                fields:
-                  - { label: '站点名称 (Name)', name: 'name', widget: 'string' }
-                  - { label: '站点简介 (Intro)', name: 'intro', widget: 'string' }
-                  - { label: '站点链接 (URL)', name: 'link', widget: 'string' }
-                  - { label: '头像图片 (Avatar URL)', name: 'avatar', widget: 'string' }
       - name: 'projects'
         label: '💻 开源项目与工具 (Projects)'
         file: 'src/content/projects.json'
@@ -246,7 +260,33 @@ collections:
                   - { label: '设备名称 (Name)', name: 'name', widget: 'string' }
                   - { label: '规格参数 (Spec)', name: 'spec', widget: 'string', required: false }
                   - { label: '使用说明与体验 (Desc)', name: 'desc', widget: 'string' }
-                  - { label: '图标 Emoji (Icon)', name: 'icon', widget: 'string', default: '💻' }
+                  - label: '图标 Emoji (Icon)'
+                    name: 'icon'
+                    widget: 'select'
+                    default: '💻'
+                    options:
+                      - { label: '💻 笔记本 / 电脑', value: '💻' }
+                      - { label: '🖥️ 显示器 / 桌面主机', value: '🖥️' }
+                      - { label: '🎮 掌机 / 游戏主机', value: '🎮' }
+                      - { label: '⌨️ 键盘', value: '⌨️' }
+                      - { label: '🖱️ 鼠标', value: '🖱️' }
+                      - { label: '🕹️ 游戏手柄', value: '🕹️' }
+                      - { label: '📱 手机', value: '📱' }
+                      - { label: '🍎 苹果设备', value: '🍎' }
+                      - { label: '📋 平板电脑', value: '📋' }
+                      - { label: '⌚ 智能手表 / 穿戴', value: '⌚' }
+                      - { label: '🎧 头戴耳机', value: '🎧' }
+                      - { label: '🎵 无线耳机 (TWS)', value: '🎵' }
+                      - { label: '🏃 运动耳机', value: '🏃' }
+                      - { label: '🔊 音箱', value: '🔊' }
+                      - { label: '🎙️ 麦克风 / 智能音箱', value: '🎙️' }
+                      - { label: '📻 黑胶唱机 / 电台', value: '📻' }
+                      - { label: '💿 CD 播放器', value: '💿' }
+                      - { label: '📟 副屏 / 桌面小屏', value: '📟' }
+                      - { label: '📽️ 投影仪', value: '📽️' }
+                      - { label: '📷 相机 / 摄影器材', value: '📷' }
+                      - { label: '💾 硬盘 / 存储', value: '💾' }
+                      - { label: '🔌 充电 / 路由器 / 配件', value: '🔌' }
                   - { label: '类别标签 (Tag，如 Laptop, Mouse, Phone)', name: 'tag', widget: 'string', default: 'Gear' }
       - name: 'skills'
         label: '🛠️ 个人技能栈 (Skills)'

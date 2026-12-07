@@ -116,7 +116,7 @@ export default defineConfig({
   // [Integrations]
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/calendar') && !page.includes('/admin')
+      filter: (page) => !page.includes('/admin')
     }),
     AstroPureIntegration(config)
   ],

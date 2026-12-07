@@ -82,19 +82,10 @@ export const theme: ThemeUserConfig = {
 }
 
 export const integ: IntegrationUserConfig = {
-  // [Links]
-  // https://astro-pure.js.org/docs/integrations/links
+  // [Links] (Disabled - kept empty to satisfy theme schema)
   links: {
-    // Friend logbook
     logbook: [],
-    // Yourself link info
-    applyTip: [
-      { name: 'Name', val: theme.title },
-      { name: 'Desc', val: theme.description || 'Null' },
-      { name: 'Link', val: 'https://tetraacc.me/' },
-      { name: 'Avatar', val: 'https://tetraacc.me/images/avatar.jpg' }
-    ],
-    // Cache avatars in `public/avatars/` to improve user experience.
+    applyTip: [],
     cacheAvatar: false
   },
   // [Search]
